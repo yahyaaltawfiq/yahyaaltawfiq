@@ -20,4 +20,9 @@ I'm a software developer who enjoys building practical solutions, learning new t
 - Build projects that solve real problems
 - Share knowledge and collaborate with others
 
-Thank you for visiting my profile!
+### Contact
+- GitHub: [@yahyaaltawfiq](https://github.com/yahyaaltawfiq)
+- LinkedIn: [Yahya Al Tawfiq](https://www.linkedin.com/)
+- Email: yahya.al.tawfiq@example.com
+
+Thank you for visiting my profile and exploring my work.
