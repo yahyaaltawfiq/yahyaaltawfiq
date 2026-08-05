@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hello, I'm Yahya Al Tawfiq 👋
 
-<!--
-**yahyaaltawfiq/yahyaaltawfiq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer who enjoys building practical solutions, learning new technologies, and creating meaningful projects.
 
-Here are some ideas to get you started:
+### About me
+- 🔭 I’m currently improving my development skills and building useful projects.
+- 🌱 I’m currently learning modern web development and software engineering practices.
+- 👯 I’m open to collaborating on interesting and impactful ideas.
+- 💬 Ask me about programming, problem-solving, and technology learning.
+- ⚡ Fun fact: I enjoy turning ideas into working solutions step by step.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- JavaScript / TypeScript
+- Python
+- Git and GitHub
+- Web development fundamentals
+
+### Goals
+- Continue learning and growing as a developer
+- Build projects that solve real problems
+- Share knowledge and collaborate with others
+
+Thank you for visiting my profile!
