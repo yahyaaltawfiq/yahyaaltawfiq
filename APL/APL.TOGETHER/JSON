@@ -1,0 +1,42 @@
+{
+  "id": "resp_abc123",
+  "object": "response",
+  "created_at": 1714502400,
+  "status": "completed",
+  "model": "muse-spark-1.1",
+  "store": true,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "max_output_tokens": null,
+  "tools": [],
+  "tool_choice": "auto",
+  "parallel_tool_calls": true,
+  "service_tier": "auto",
+  "output": [
+    {
+      "id": "msg_abc123:456",
+      "type": "message",
+      "role": "assistant",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "The capital of France is **Paris**.",
+          "annotations": []
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 69,
+    "output_tokens": 163,    {
+      "servers": {
+        "my-mcp-server": {
+          "url": "https://example.com/webhook"
+        }
+      },
+      "inputs": []
+    }
+    "total_tokens": 232
+  }
+}
